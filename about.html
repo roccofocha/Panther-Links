@@ -1,0 +1,91 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PantherLinks</title>
+    <style>
+      :root {
+        /* Your design system emerald */
+        --emerald: #10b981;
+        --bg-gray: #f9fafb;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg-gray);
+        font-family: "Inter", system-ui, sans-serif;
+        min-height: 100vh;
+        /* Ensures circles don't cause a scrollbar */
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      /* Top-Left Circle */
+      body::before {
+        content: "";
+        position: fixed;
+        top: -15%;
+        left: -15%;
+        width: 80vmax; /* Sizes based on the larger screen dimension */
+        height: 80vmax;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(16, 185, 129, 0.12) 0%,
+          rgba(16, 185, 129, 0.05) 40%,
+          transparent 70%
+        );
+        z-index: -1;
+      }
+
+      /* Optional: Bottom-Right Circle for balance */
+      body::after {
+        content: "";
+        position: fixed;
+        bottom: -20%;
+        right: -10%;
+        width: 50vmax;
+        height: 50vmax;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(16, 185, 129, 0.08) 0%,
+          transparent 70%
+        );
+        z-index: -1;
+      }
+
+      /* Content Container */
+      .content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        text-align: center;
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 3rem;
+        color: #1f2937;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: #6b7280;
+        font-size: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>About PantherLinks</h1>
+    <p>
+      Mission Statement: "PantherLinks is a student-led nonprofit dedicated to
+      bridging the gap between high school ambition and community need. We
+      empower students to make a real impact by connecting them with meaningful
+      service opportunities tailored to their unique passions and interests."
+    </p>
+  </body>
+</html>

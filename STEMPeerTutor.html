@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STEM Peer Tutor Events | PantherLinks</title>
+    <style>
+      :root {
+        --indigo-primary: #4b0082; /* Deep Indigo */
+        --indigo-light: #6a5acd; /* Slate Blue for hover */
+        --panther-gold: #d4af37; /* Classic Gold accent */
+        --pure-white: #ffffff;
+        --off-white: #f8f9fa;
+        --text-gray: #444;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background-color: var(--pure-white); /* Main background is now white */
+        margin: 0;
+        color: var(--text-gray);
+      }
+
+      header {
+        background-color: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 3rem 1rem;
+        text-align: center;
+        border-bottom: 6px solid var(--panther-gold);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      /* Filter Section */
+      .filter-bar {
+        background: var(--off-white);
+        padding: 1.2rem;
+        border-radius: 12px;
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-bottom: 3rem;
+        border: 1px solid #eee;
+      }
+
+      select,
+      input {
+        padding: 0.8rem;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        flex: 1;
+        min-width: 200px;
+        outline: none;
+        transition: border-color 0.3s;
+      }
+
+      select:focus,
+      input:focus {
+        border-color: var(--indigo-light);
+      }
+
+      /* Event Grid */
+      .event-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+        gap: 2.5rem;
+      }
+
+      /* Event Card */
+      .card {
+        background: var(--pure-white);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        border: 1px solid #eaeaea;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 24px rgba(75, 0, 130, 0.12);
+        border-color: var(--indigo-light);
+      }
+
+      .card-content {
+        padding: 1.8rem;
+      }
+
+      .subject-tag {
+        background: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 5px 12px;
+        border-radius: 6px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .card h3 {
+        margin: 1.2rem 0 0.6rem;
+        color: var(--indigo-primary);
+        font-size: 1.4rem;
+      }
+
+      .event-details {
+        font-size: 0.95rem;
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+      }
+
+      .hours-badge {
+        display: block;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        color: var(--panther-gold);
+        font-size: 0.9rem;
+      }
+
+      .btn-signup {
+        display: block;
+        text-align: center;
+        background-color: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 1rem;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: background 0.3s;
+      }
+
+      .btn-signup:hover {
+        background-color: var(--indigo-light);
+      }
+
+      footer {
+        text-align: center;
+        padding: 4rem 1rem;
+        color: #888;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>PantherLinks STEM Tutor Hub</h1>
+      <p style="opacity: 0.9; font-weight: 300">
+        Empowering student-led education through meaningful service.
+      </p>
+    </header>
+
+    <div class="container">
+      <div class="filter-bar">
+        <select>
+          <option value="">Search Subject</option>
+          <option value="math">Mathematics</option>
+          <option value="science">Biological Sciences</option>
+          <option value="cs">Computer Science</option>
+          <option value="phys">Physics</option>
+        </select>
+        <input type="text" placeholder="Filter by school or keyword..." />
+      </div>
+
+      <div class="event-grid">
+        <div class="card">
+          <div class="card-content">
+            <span class="subject-tag">Mathematics</span>
+            <h3>Calculus Peer Review</h3>
+            <p class="event-details">
+              📅 Wednesday, Nov 1 <br />
+              📍 Panther Resource Center (Room 204)
+            </p>
+            <span class="hours-badge">✨ 2.0 Service Hours</span>
+            <a href="#" class="btn-signup">Volunteer as Tutor</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <span class="subject-tag">Computer Science</span>
+            <h3>Intro to Web Dev (HTML/CSS)</h3>
+            <p class="event-details">
+              📅 Friday, Nov 3 <br />
+              📍 Virtual via Google Meet
+            </p>
+            <span class="hours-badge">✨ 1.5 Service Hours</span>
+            <a href="#" class="btn-signup">Volunteer as Tutor</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <span class="subject-tag">Science</span>
+            <h3>Chemistry Lab Support</h3>
+            <p class="event-details">
+              📅 Recurring Thursdays <br />
+              📍 East Side Community Center
+            </p>
+            <span class="hours-badge">✨ 3.0 Service Hours</span>
+            <a href="#" class="btn-signup">Volunteer as Tutor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>&copy; 2026 PantherLinks. Led by students, for students.</footer>
+  </body>
+</html>

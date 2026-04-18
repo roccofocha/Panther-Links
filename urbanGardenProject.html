@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indigo Garden | Urban Events</title>
+    <style>
+      /* Modern Indigo & White Palette */
+      :root {
+        --indigo-primary: #4b0082; /* Classic Indigo */
+        --indigo-dark: #310055;
+        --garden-green: #5d8233;
+        --pure-white: #ffffff;
+        --off-white: #f8f9fa;
+        --text-dark: #2d2d2d;
+      }
+
+      body {
+        font-family: "Segoe UI", Roboto, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        color: var(--text-dark);
+        background-color: var(--off-white);
+      }
+
+      /* Indigo Header with White Text */
+      header {
+        background-color: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 3rem 1rem;
+        text-align: center;
+        border-bottom: 6px solid var(--garden-green);
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+
+      /* Clean White Cards */
+      .event-card {
+        background: var(--pure-white);
+        border: 1px solid #e0e0e0;
+        padding: 2rem;
+        margin-bottom: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(75, 0, 130, 0.05);
+        transition: all 0.3s ease;
+      }
+
+      .event-card:hover {
+        box-shadow: 0 8px 20px rgba(75, 0, 130, 0.12);
+        border-color: var(--indigo-primary);
+      }
+
+      .date-badge {
+        display: inline-block;
+        background-color: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 0.3rem 0.8rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      h2 {
+        margin: 0.5rem 0;
+        color: var(--indigo-dark);
+      }
+
+      .location {
+        color: var(--garden-green);
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-block;
+        background: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 0.7rem 1.5rem;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+
+      .btn:hover {
+        background: var(--garden-green);
+      }
+
+      footer {
+        text-align: center;
+        padding: 3rem;
+        background: var(--indigo-dark);
+        color: var(--pure-white);
+        margin-top: 4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Indigo Skies Urban Garden</h1>
+      <p>Community Growth & Sustainable Living</p>
+    </header>
+
+    <div class="container">
+      <section style="text-align: center; margin-bottom: 3rem">
+        <h2>Upcoming Community Events</h2>
+        <p>
+          Join us under the indigo sky for gardening, learning, and connection.
+        </p>
+      </section>
+
+      <div class="event-card">
+        <div class="date-badge">SAT | MAY 23</div>
+        <h2>Harvesting Indigo: Natural Dye Workshop</h2>
+        <p class="location">North Garden Pavilion</p>
+        <p>
+          Discover the history and science of indigo dyeing. Bring your own
+          white cotton t-shirt to dip in our organic fermentation vats!
+        </p>
+        <a href="#" class="btn">Register for Workshop</a>
+      </div>
+
+      <div class="event-card">
+        <div class="date-badge">FRI | JUNE 12</div>
+        <h2>Moonlight Yoga in the Garden</h2>
+        <p class="location">The Meditation Lawn</p>
+        <p>
+          A peaceful evening session surrounded by blooming jasmine. Please
+          bring your own mat and a white towel.
+        </p>
+        <a href="#" class="btn">Book a Spot</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Indigo Skies Urban Garden Project</p>
+      <p>123 Greenway Blvd, Urban Core</p>
+    </footer>
+  </body>
+</html>

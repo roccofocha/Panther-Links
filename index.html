@@ -1,0 +1,311 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Panther Links</title>
+    <style>
+      img {
+        width: 600px;
+        height: 100vh;
+        border-radius: 10px;
+        margin-left: 300px;
+      }
+
+      p.p1 {
+        margin-left: 425px;
+        font-weight: lighter;
+        font-size: 60px;
+        color: #4f46e5;
+        margin-left: 25px;
+      }
+
+      h1 {
+        font-size: xx-large;
+        text-align: center;
+        font-family: "Times New Roman", Times, serif;
+      }
+
+      :root {
+        --primary: #4f46e5;
+        --primary-hover: #4338ca;
+        --secondary: #10b981;
+        --text-dark: #1f2937;
+        --text-light: #6b7280;
+        --bg-gray: #f9fafb;
+        --white: #ffffff;
+        --shadow:
+          0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        --radius: 12px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+      }
+
+      /* Layout Containers */
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header & Navigation */
+      header {
+        background: var(--white);
+        padding: 1rem 0;
+        border-bottom: 1px solid #e5e7eb;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 80px 0;
+        text-align: center;
+        background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        color: var(--white);
+      }
+
+      .hero h1 {
+        font-size: xx-large;
+        margin-bottom: 1rem;
+        font-family: "Times New Roman", Times, serif;
+        
+      }
+
+      /* Opportunity Cards Grid */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .card {
+        background: var(--white);
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: transform 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card-content {
+        padding: 1.5rem;
+      }
+
+      .tag {
+        display: inline-block;
+        background: #ecfdf5;
+        color: var(--secondary);
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 4px 12px;
+        border-radius: 99px;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Form Elements & Buttons */
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: var(--radius);
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.2s;
+        border: none;
+      }
+
+      .btn-primary {
+        background-color: var(--primary);
+        color: var(--white);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--primary-hover);
+      }
+
+      /* Responsive Adjustments */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2rem;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      #button {
+        background-color: #4f46e5;
+        color: #ffffff;
+        padding: 40px 20px;
+        border-radius: 6px;
+        border: none;
+        font-weight: 600;
+        box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+        transition: background-color 0.2s;
+        height: 120px;
+        width: 240px;
+        margin-left: 450px;
+        font-size: larger;
+      }
+
+      button:hover {
+        background-color: #4338ca; /* A slightly darker indigo */
+      }
+      body,
+      .main-wrapper {
+        /* Using your variables for the background color */
+        background-color: var(--bg-gray);
+        position: relative;
+        min-height: 100vh;
+      }
+
+      /* We use the ::before pseudo-element so the background pattern stays separate from your content */
+      body::before {
+        content: "";
+        position: absolute;
+        top: -20%; /* Nudge it slightly off-screen for that 'overflow' look */
+        left: -20%; /* Nudge it slightly off-screen */
+        width: 100vh; /* The width and height must be huge to be subtle */
+        height: 100vh;
+        border-radius: 50%; /* Make it a circle */
+
+        /* The Emerald Fading Gradient */
+        background: radial-gradient(
+          circle,
+          rgba(16, 185, 129, 0.1) 0%,
+          /* Using your --secondary emerald, set to 10% opacity */
+          rgba(3, 255, 171, 0.05) 40%,
+          /* Slight fade to 5% opacity */ rgba(16, 185, 129, 0) 70%
+            /* Fades completely to transparent at 70% */
+        );
+
+        z-index: -1; /* Ensures it stays BEHIND your text and cards */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-wrapper">
+      <div class="container">
+        <nav>
+          <a href="#" class="logo">PantherLinks</a>
+          <div style="display: flex; gap: 20px; font-weight: 500">
+            <a href="#" style="text-decoration: none; color: var(--text-dark)"
+              >Browse</a
+            >
+            <a href="#" style="text-decoration: none; color: var(--text-dark)"
+              >My Hours</a
+            >
+            <a href="profile.html" class="text-decoration: none; color: #4f46e5"
+              >Profile</a
+            >
+          </div>
+        </nav>
+
+        <section class="hero">
+          <h1>
+            Find service that <br /><span style="color: var(--secondary)"
+              >actually matters.</span
+            >
+          </h1>
+          <p>
+            A community platform for high schoolers to discover local
+            opportunities and track graduation hours effortlessly.
+          </p>
+          <a href="#browse" class="btn">Start Volunteering</a>
+        </section>
+
+        <h2 id="browse" style="margin-bottom: 2rem">Trending Opportunities</h2>
+        <div class="grid">
+          <div class="card">
+            <span class="tag">Environment</span>
+            <h3>Urban Garden Project</h3>
+            <p style="color: var(--text-light)">
+              Help plant native species and maintain the local community garden.
+            </p>
+            <a
+              href="#"
+              class="btn"
+              style="background: transparent; color: var(--primary); padding: 0"
+              >Learn more →</a
+            >
+            <a href="urbanGardenProject.html">
+.              View the Urban Garden Project Tab</a
+            >
+          </div>
+
+          <div class="card">
+            <span class="tag">Education</span>
+            <h3>STEM Peer Tutor</h3>
+            <p style="color: var(--text-light)">
+              Help middle school students with algebra and introductory coding.
+            </p>
+            <a
+              href="#"
+              class="btn"
+              style="background: transparent; color: var(--primary); padding: 0"
+              >Learn more →</a
+the .            >
+            <a href="STEMPeerTutor.html"> View STEM Peer Tutor Tab</a>
+          </div>
+
+          <div class="card">
+            <span class="tag">Advocacy</span>
+            <h3>Social Media Intern</h3>
+            <p style="color: var(--text-light)">
+              Create graphics and content for a local non-profit animal shelter.
+            </p>Learn More
+            
+            
+            <a href="nonProfitAnimalShelter.html"> View the Non Profit Animal Shelter </a>
+          </div>
+
+            
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <img
+      src="https://svdpli.org/wp-content/uploads/2022/04/iStock-1303107115-1-1-1024x683.jpg"
+      alt="Unavalible"
+    />
+    <p class="p1">Find community service in your area today!</p>
+
+    <a href="about.html" class="button-style">
+      <button id="button" type="button">About</button>
+    </a>
+  </body>
+</html>

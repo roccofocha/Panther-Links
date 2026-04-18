@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animal Shelter Service | PantherLinks</title>
+    <style>
+      :root {
+        --indigo-primary: #4b0082;
+        --indigo-hover: #3a0066;
+        --pure-white: #ffffff;
+        --soft-gray: #f9f9fb;
+        --accent-gold: #d4af37;
+        --text-main: #2d2d2d;
+      }
+
+      body {
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: var(--pure-white);
+        margin: 0;
+        color: var(--text-main);
+        line-height: 1.6;
+      }
+
+      /* Hero Section */
+      header {
+        background-color: var(--indigo-primary);
+        color: var(--pure-white);
+        padding: 4rem 1rem;
+        text-align: center;
+        border-bottom: 8px solid var(--accent-gold);
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem;
+      }
+
+      h1 {
+        margin-bottom: 0.5rem;
+        font-size: 2.5rem;
+      }
+      .subtitle {
+        opacity: 0.9;
+        font-size: 1.1rem;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* Shelter Stats / Info */
+      .shelter-intro {
+        text-align: center;
+        margin-bottom: 4rem;
+        padding: 2rem;
+        background: var(--soft-gray);
+        border-radius: 20px;
+      }
+
+      /* Event Grid */
+      .event-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      /* Animal Shelter Cards */
+      .shelter-card {
+        background: var(--pure-white);
+        border: 2px solid #eee;
+        border-radius: 24px; /* More rounded for a friendly feel */
+        padding: 2rem;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .shelter-card:hover {
+        border-color: var(--indigo-primary);
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(75, 0, 130, 0.1);
+      }
+
+      .category-tag {
+        color: var(--indigo-primary);
+        font-weight: 800;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        display: block;
+      }
+
+      .shelter-card h3 {
+        margin: 0 0 1rem 0;
+        color: var(--indigo-primary);
+        font-size: 1.5rem;
+      }
+
+      .details-list {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 1.5rem 0;
+        font-size: 0.95rem;
+        color: #555;
+      }
+
+      .details-list li {
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+      }
+
+      .hours-highlight {
+        background: #f0ebf7;
+        color: var(--indigo-primary);
+        padding: 4px 12px;
+        border-radius: 50px;
+        font-weight: bold;
+        font-size: 0.85rem;
+        display: inline-block;
+        margin-bottom: 1.5rem;
+      }
+
+      .btn-action {
+        margin-top: auto;
+        background: var(--indigo-primary);
+        color: white;
+        text-align: center;
+        text-decoration: none;
+        padding: 1rem;
+        border-radius: 12px;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+
+      .btn-action:hover {
+        background: var(--indigo-hover);
+      }
+
+      footer {
+        text-align: center;
+        padding: 4rem;
+        background: var(--soft-gray);
+        margin-top: 4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Paws & Purpose</h1>
+      <p class="subtitle">
+        Connecting high school volunteers with our local animal shelter
+        partners. Every hand helps a paw.
+      </p>
+    </header>
+
+    <div class="container">
+      <div class="shelter-intro">
+        <h2>Why Volunteer with Animals?</h2>
+        <p>
+          Beyond earning service hours, animal shelter work builds empathy,
+          reduces stress, and provides vital social interaction for pets waiting
+          for their forever homes.
+        </p>
+      </div>
+
+      <div class="event-grid">
+        <div class="shelter-card">
+          <span class="category-tag">Direct Care</span>
+          <h3>Dog Walking & Socialization</h3>
+          <ul class="details-list">
+            <li>📍 North County Shelter</li>
+            <li>📅 Shifts: Sat/Sun Mornings</li>
+            <li>⚠️ Orientation Required</li>
+          </ul>
+          <span class="hours-highlight">✨ 2-4 Hours / Shift</span>
+          <a href="#" class="btn-action">Sign Up to Walk</a>
+        </div>
+
+        <div class="shelter-card">
+          <span class="category-tag">Operations</span>
+          <h3>Shelter Cleanup Crew</h3>
+          <ul class="details-list">
+            <li>📍 Main Street Adoption Center</li>
+            <li>📅 Every Friday @ 4:00 PM</li>
+            <li>🧤 Supplies provided</li>
+          </ul>
+          <span class="hours-highlight">✨ 1.5 Hours</span>
+          <a href="#" class="btn-action">Join the Crew</a>
+        </div>
+
+        <div class="shelter-card">
+          <span class="category-tag">Special Event</span>
+          <h3>Adoption Fair Assistant</h3>
+          <ul class="details-list">
+            <li>📍 City Park Pavilion</li>
+            <li>📅 Oct 12th (All Day)</li>
+            <li>👕 T-shirt included!</li>
+          </ul>
+          <span class="hours-highlight">✨ 6.0 Hours</span>
+          <a href="#" class="btn-action">Register Now</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Part of the PantherLinks Network</p>
+      <p style="font-size: 0.8rem; color: #999">
+        &copy; 2026 PantherLinks. All Rights Reserved.
+      </p>
+    </footer>
+  </body>
+</html>

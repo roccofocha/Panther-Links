@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PantherLinks | Volunteer Impact</title>
+    <style>
+      :root {
+        --indigo: #4b0082; /* Deep Indigo */
+        --white: #ffffff;
+        --soft-gray: #f9f9fc; /* A subtle off-white for contrast */
+        --text-dark: #333333;
+      }
+
+      body {
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        margin: 0;
+        background-color: var(--white);
+        color: var(--text-dark);
+      }
+
+      /* ALBUM SECTION */
+      .album-section {
+        padding: 80px 20px;
+        background-color: var(--soft-gray);
+        text-align: center;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .album-header h2 {
+        color: var(--indigo);
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .album-header p {
+        font-size: 1.2rem;
+        color: #666;
+        margin-bottom: 50px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* The Photo Grid */
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      /* Individual Photo Container */
+      .photo-item {
+        background-color: var(--white);
+        border: 2px solid var(--indigo);
+        border-radius: 12px;
+        overflow: hidden; /* Keeps image inside borders */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+        position: relative; /* For caption positioning */
+      }
+
+      /* Hover Effect */
+      .photo-item:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(75, 0, 130, 0.2);
+      }
+
+      /* The Image Itself */
+      .photo-item img {
+        width: 100%;
+        height: 250px; /* Fixed height to keep grid neat */
+        object-fit: cover; /* Crops image to fit the container without stretching */
+        display: block;
+      }
+
+      /* Photo Caption */
+      .photo-caption {
+        padding: 15px;
+        background-color: var(--indigo);
+        color: var(--white);
+        text-align: left;
+      }
+
+      .photo-caption h4 {
+        margin: 0 0 5px 0;
+        font-size: 1.1rem;
+      }
+
+      .photo-caption p {
+        margin: 0;
+        font-size: 0.9rem;
+        opacity: 0.9;
+        font-style: italic;
+      }
+
+      /* For very small screens */
+      @media (max-width: 600px) {
+        .album-header h2 {
+          font-size: 2rem;
+        }
+        .photo-grid {
+          grid-template-columns: 1fr;
+        } /* Stack vertically */
+      }
+    </style>
+  </head>
+  <body>
+    <section class="album-section">
+      <div class="container">
+        <div class="album-header">
+          <h2>Our Volunteers in Action</h2>
+          <div
+            style="
+              width: 100px;
+              height: 4px;
+              background-color: var(--indigo);
+              margin: 0 auto 30px;
+            "
+          ></div>
+          <p>
+            PantherLinks connects students with passion to communities with
+            need. See how we are making a real impact.
+          </p>
+        </div>
+
+        <div class="photo-grid">
+          <div class="photo-item">
+            <img
+              src="https://images.unsplash.com/photo-1599203608298-23bb80a133d1?q=80&w=600"
+              alt="Students planting trees"
+            />
+            <div class="photo-caption">
+              <h4>Community Garden Build</h4>
+              <p>Burlingame, CA | 2026</p>
+            </div>
+          </div>
+
+          <div class="photo-item">
+            <img
+              src="https://images.unsplash.com/photo-1610339943269-e0d0469b62f1?q=80&w=600"
+              alt="High school student packing food boxes"
+            />
+            <div class="photo-caption">
+              <h4>Houston Food Bank Drive</h4>
+              <p>Houston, TX | 2025</p>
+            </div>
+          </div>
+
+          <div class="photo-item">
+            <img
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600"
+              alt="Teen teaching an elderly person how to use a tablet"
+            />
+            <div class="photo-caption">
+              <h4>Senior Tech Workshop</h4>
+              <p>Student Mentor Program</p>
+            </div>
+          </div>
+
+          <div class="photo-item">
+            <img
+              src="https://ci3.googleusercontent.com/mail-img-att/AGAZnRpTYSkXeLnA2qahAROM0DCTm0WYidqEac62DnPCpw3q78fPEAO-HlzZq-h2Cgp9uZLW-65OfwfISdgWM8JPPyVJaAGQM7jtgFoveEv1SXeLkr9idV7VGPPd9eUrJF-CNISlTwysblhpRG6HXgLluZKdJz87EaSVZLN3jJXzakyM9L4uNFLRSFAMtKdq8m-YJs9qgnChL_R2WXvaSu5wm4T9uou5xn4X5e62wj_5zh0RrnmQ9Ky6fXNEKE1TDjPfBFXJCU8IJwG0X3CAxdfC46TQjZ9VQB9TJbaAXWFmqQpWbKWoidlQpWxmzf7YY-ocxv6nBZj9KRyVxCpSBIzKCGFM9rMg7AnbSzzdb1Xu_4bhcTDhDP5xmA0An-DhmarDYzw3WNGqyxT0gi4xrmsypwxL255DP6o1CBOWAm7WiichzZf7rooAR7hZ-r5C6qbccVduEtNfXIBXpx9RSHntGWTgF0lNGfhlKFvdAw_k8GnWrEXj8EN0035aJUWtfoAqTjzMA4kMsr7kFnmoXxXiNLz-ZQCAklpd9nL6xxnVRp1IPZlwS10RAQ0MsgCtIoOvvwDKvOrhW_Pg03iIbQ_B8VqzEURsG6PaO8s1lUrL1wpKatqNPifYHPDWzitQotprnxUd67SNsnBqAvG4LBMCVY6frOfVSXNZhP98KwOHm2WCgZtmHyFcePMx99eZSTMW9qYDIXkuxhd615y7cj1aURVPCbh3_XnhCwkRWvBmwHWrvVfe-mRH9bb9RG_aaS4w9lsD9-WNKW6K-jtFQ664qhQrljVU1Mf9TILdIGB4nc_kchn0WDa2lz8U0DgpMAAGUxBcn5X7GT-3PrIHJYDSakTowFZzKZ0qeEfEZRmy5rqG7d8HFE9_KmLCEHPCPU9CJ4nh5zqMepvYsGLYNuZkQexMnEDojUCRYUWom6usmRHN3Q1MNkx2XOHLNNyGscocPlhfq2d_dh0Xt0vufVlF2n34dt3XW39yGrSg2cuZOzfn2BaPT3VFA5yt11CGYHzDZA49Wj0hTbNx9MJMIo62aTK_z-CyvGlVRfPPx4ZMjdktbwA=s0-l75-ft"
+              alt="Volunteers setting up for Panther Hacks"
+            />
+            <div class="photo-caption">
+              <h4>Panther Hacks Hackathon</h4>
+              <p>Burlingame, CA | Prep Crew</p>
+            </div>
+          </div>
+
+          <div class="photo-item">
+            <img
+              src="https://images.unsplash.com/photo-1618477462149-ae1e247b9f36?q=80&w=600"
+              alt="Two students working on their project for the Panther Hacks Hackathon."
+            />
+            <div class="photo-caption">
+              <h4>Earth Day Cleanup</h4>
+              <p>Coastline Preservation Team</p>
+            </div>
+          </div>
+
+          <div class="photo-item">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=600"
+              alt="Students studying together"
+            />
+            <div class="photo-caption">
+              <h4>After-School Tutoring</h4>
+              <p>Bridging the Gap | Algebra I</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

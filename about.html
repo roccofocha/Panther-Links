@@ -1,91 +1,140 @@
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PantherLinks</title>
     <style>
       :root {
-        /* Your design system emerald */
-        --emerald: #10b981;
-        --bg-gray: #f9fafb;
+        --indigo: #4b0082;
+        --white: #ffffff;
+        --soft-indigo: #f5f0ff;
       }
 
       body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
         margin: 0;
-        padding: 0;
-        background-color: var(--bg-gray);
-        font-family: "Inter", system-ui, sans-serif;
-        min-height: 100vh;
-        /* Ensures circles don't cause a scrollbar */
-        overflow-x: hidden;
-        position: relative;
+        background-color: var(--white);
+        color: #333;
       }
 
-      /* Top-Left Circle */
-      body::before {
-        content: "";
-        position: fixed;
-        top: -15%;
-        left: -15%;
-        width: 80vmax; /* Sizes based on the larger screen dimension */
-        height: 80vmax;
-        border-radius: 50%;
-        background: radial-gradient(
-          circle,
-          rgba(16, 185, 129, 0.12) 0%,
-          rgba(16, 185, 129, 0.05) 40%,
-          transparent 70%
-        );
-        z-index: -1;
-      }
-
-      /* Optional: Bottom-Right Circle for balance */
-      body::after {
-        content: "";
-        position: fixed;
-        bottom: -20%;
-        right: -10%;
-        width: 50vmax;
-        height: 50vmax;
-        border-radius: 50%;
-        background: radial-gradient(
-          circle,
-          rgba(16, 185, 129, 0.08) 0%,
-          transparent 70%
-        );
-        z-index: -1;
-      }
-
-      /* Content Container */
-      .content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        height: 100vh;
+      /* Hero Section */
+      .about-section {
+        padding: 80px 20px;
         text-align: center;
-        padding: 20px;
+        background-color: var(--white);
       }
 
-      h1 {
-        font-size: 3rem;
-        color: #1f2937;
-        margin-bottom: 10px;
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
       }
 
-      p {
-        color: #6b7280;
+      .about-section h1 {
+        color: var(--indigo);
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .divider {
+        width: 80px;
+        height: 4px;
+        background-color: var(--indigo);
+        margin: 0 auto 40px;
+        border-radius: 2px;
+      }
+
+      /* Mission Box */
+      .mission-container {
+        background-color: var(--indigo);
+        color: var(--white);
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(75, 0, 130, 0.2);
+        line-height: 1.8;
         font-size: 1.2rem;
+        font-style: italic;
+      }
+
+      .mission-header {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+        opacity: 0.8;
+        font-style: normal;
+      }
+
+      /* Detail Grid */
+      .details-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 60px;
+      }
+
+      .detail-item {
+        padding: 20px;
+        border: 2px solid var(--indigo);
+        border-radius: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .detail-item:hover {
+        background-color: var(--soft-indigo);
+        transform: translateY(-5px);
+      }
+
+      .detail-item h3 {
+        color: var(--indigo);
+        margin-top: 0;
+      }
+
+      .detail-item p {
+        font-size: 0.95rem;
+        color: #555;
       }
     </style>
   </head>
   <body>
-    <h1>About PantherLinks</h1>
-    <p>
-      Mission Statement: "PantherLinks is a student-led nonprofit dedicated to
-      bridging the gap between high school ambition and community need. We
-      empower students to make a real impact by connecting them with meaningful
-      service opportunities tailored to their unique passions and interests."
-    </p>
+    <section class="about-section">
+      <div class="container">
+        <h1>About Us</h1>
+        <div class="divider"></div>
+
+        <div class="mission-container">
+          <div class="mission-header">Our Mission Statement</div>
+          "PantherLinks is a student-led nonprofit dedicated to bridging the gap
+          between high school ambition and community need. We empower students
+          to make a real impact by connecting them with meaningful service
+          opportunities tailored to their unique passions and interests."
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-item">
+            <h3>Student-Led</h3>
+            <p>
+              Founded and operated by students who understand the challenges of
+              finding impactful volunteer work.
+            </p>
+          </div>
+          <div class="detail-item">
+            <h3>Tailored Impact</h3>
+            <p>
+              We don't just find "any" work; we find opportunities that align
+              with your specific career goals and hobbies.
+            </p>
+          </div>
+          <div class="detail-item">
+            <h3>Community Growth</h3>
+            <p>
+              By strengthening local nonprofits with dedicated youth, we build a
+              better future for everyone.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>

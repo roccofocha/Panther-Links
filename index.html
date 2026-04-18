@@ -3,6 +3,9 @@
   <head>
     <title>Panther Links</title>
     <style>
+      img1{
+
+      }
       img {
         width: 600px;
         height: 100vh; 
@@ -213,31 +216,45 @@
           /* Using your --secondary emerald, set to 10% opacity */
           rgba(3, 255, 171, 0.05) 40%,
           /* Slight fade to 5% opacity */ rgba(16, 185, 129, 0) 70%
-            /* Fades completely to transparent at 70% */
+            
         );
 
-        z-index: -1; /* Ensures it stays BEHIND your text and cards */
+        z-index: -1; 
       }
+      .emerald-pattern {
+      width: 100%;
+      height: 100vh;
+      
+      /* The first color is the circle, the second is the background */
+      background-image: radial-gradient(#50c878 20%, transparent 20%);
+      
+      /* Background color for the space between circles */
+      background-color: #064e3b;
+      
+      /* Adjust this to change the size and density of the circles */
+      background-size: 60px 60px;
+    }
     </style>
   </head>
   <body>
-    <div class="main-wrapper">
-      <div class="container">
-        <nav>
-          <a href="#" class="logo">PantherLinks</a>
-          <div style="display: flex; gap: 20px; font-weight: 500">
+  <div class="main-wrapper">
+    <div class="container">
+      <nav style="display: flex; align-items: center; justify-content: space-between; padding: 10px 0;">
+        
+        <a href="#" class="logo" style="text-decoration: none; font-weight: bold; color: var(--indigo, #4B0082);">
+          PantherLinks
+        </a>
 
-            <a href="myhours.html" class="text-decoration: none; color: var(--text-dark)"
-              >My Hours</a
-            >
-            <a href="profile.html" class="text-decoration: none; color: #4f46e5"
-              >Profile</a
-            >
-            <a href="browser.html">Browse</a>
-          </div>
-        </nav>
+        <div style="display: flex; gap: 30px; align-items: center; font-weight: 500;">
+          <a href="myhours.html" style="text-decoration: none; color: var(--text-dark, #333);">My Hours</a>
+          <a href="profile.html" style="text-decoration: none; color: #4B0082;">Profile</a>
+          <a href="browser.html" style="text-decoration: none; color: var(--text-dark, #333);">Browse</a>
+          <a href="photoAlbum.html" style="text-decoration: none; color: var(--text-dark, #333);">Photo Album</a>
+        </div>
 
-        <a href="photoAlbum.html">Photo Album</a>
+      </nav>
+    </div>
+  </div>
 
         <section class="hero">
           <h1>
@@ -308,6 +325,7 @@ the .            >
       src="https://svdpli.org/wp-content/uploads/2022/04/iStock-1303107115-1-1-1024x683.jpg"
       alt="Unavalible"
     />
+    
     <p class="p1">Find community service in your area today!</p>
 
     <a href="about.html" class="button-style">

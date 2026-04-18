@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indigo Service Browser</title>
+    <style>
+      :root {
+        --indigo: #4b0082;
+        --white: #ffffff;
+        --bg-gray: #f4f4f9;
+      }
+
+      body {
+        font-family: "Segoe UI", Helvetica, sans-serif;
+        background-color: var(--bg-gray);
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* Browser Header */
+      .browser-header {
+        width: 100%;
+        background-color: var(--indigo);
+        padding: 20px 0;
+        display: flex;
+        justify-content: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      .search-container {
+        width: 90%;
+        max-width: 800px;
+        display: flex;
+        gap: 10px;
+      }
+
+      #urlBar {
+        flex: 1;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        outline: none;
+      }
+
+      .btn-browser {
+        background-color: var(--white);
+        color: var(--indigo);
+        border: none;
+        padding: 0 30px;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn-browser:hover {
+        background-color: #e0e0e0;
+      }
+
+      /* Viewport */
+      .viewport {
+        width: 90%;
+        max-width: 800px;
+        margin-top: 40px;
+        min-height: 600px;
+      }
+
+      .event-card {
+        background: var(--white);
+        border: 2px solid var(--indigo);
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 20px;
+        display: none; /* Initially hidden */
+        animation: fadeIn 0.5s ease-in;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .event-card h2 {
+        margin-top: 0;
+        color: var(--indigo);
+        border-bottom: 2px solid var(--indigo);
+        padding-bottom: 10px;
+      }
+
+      .tag {
+        display: inline-block;
+        background: var(--indigo);
+        color: white;
+        padding: 5px 12px;
+        border-radius: 15px;
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+
+      .placeholder {
+        text-align: center;
+        color: var(--indigo);
+        margin-top: 100px;
+      }
+
+      #no-results {
+        display: none;
+        text-align: center;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="browser-header">
+      <div class="search-container">
+        <input
+          type="text"
+          id="urlBar"
+          placeholder="Search a city (e.g., Houston or Burlingame)..."
+        />
+        <button class="btn-browser" onclick="executeSearch()">Browser</button>
+      </div>
+    </div>
+
+    <div class="viewport">
+      <div id="home-screen" class="placeholder">
+        <h1>Service Navigator</h1>
+        <p>Enter your location to discover community events.</p>
+      </div>
+
+      <div class="event-card burlingame">
+        <span class="tag">Local Hackathon</span>
+        <h2>Panther Hacks Hackathon</h2>
+        <p><strong>Hosted by:</strong> Panther Hacks Club</p>
+        <p><strong>Location:</strong> Burlingame, California</p>
+        <p>
+          Join fellow students and creators for a weekend of coding, innovation,
+          and community problem-solving. Volunteers needed for mentoring and
+          logistics!
+        </p>
+        <button class="btn-browser" style="border: 1px solid var(--indigo)">
+          Register Here
+        </button>
+      </div>
+
+      <div class="event-card houston">
+        <span class="tag">Food Security</span>
+        <h2>Houston Food Bank</h2>
+        <p>
+          Help sort and pack food for distribution to over 1 million people in
+          the Houston area.
+        </p>
+      </div>
+
+      <div class="event-card houston">
+        <span class="tag">Sustainability</span>
+        <h2>The Cycle Fusion</h2>
+        <p>
+          Community bike refurbishing and distribution programs to help people
+          stay mobile.
+        </p>
+      </div>
+
+      <div class="event-card houston">
+        <span class="tag">Human Services</span>
+        <h2>The Beacon</h2>
+        <p>
+          Providing essential services like meals and laundry for the homeless
+          community in downtown Houston.
+        </p>
+      </div>
+
+      <div id="no-results">
+        <h3>No results found for that location.</h3>
+        <p>Try "Houston" or "Burlingame".</p>
+      </div>
+    </div>
+
+    <script>
+      function executeSearch() {
+        const query = document.getElementById("urlBar").value.toLowerCase();
+        const home = document.getElementById("home-screen");
+        const noResults = document.getElementById("no-results");
+
+        // Hide everything first
+        home.style.display = "none";
+        noResults.style.display = "none";
+        const allCards = document.querySelectorAll(".event-card");
+        allCards.forEach((card) => (card.style.display = "none"));
+
+        let found = false;
+
+        // Show results based on keywords
+        if (query.includes("burlingame")) {
+          document
+            .querySelectorAll(".burlingame")
+            .forEach((c) => (c.style.display = "block"));
+          found = true;
+        }
+
+        if (query.includes("houston")) {
+          document
+            .querySelectorAll(".houston")
+            .forEach((c) => (c.style.display = "block"));
+          found = true;
+        }
+
+        if (!found && query !== "") {
+          noResults.style.display = "block";
+        } else if (query === "") {
+          home.style.display = "block";
+        }
+      }
+    </script>
+  </body>
+</html>
